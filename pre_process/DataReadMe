@@ -1,0 +1,44 @@
+SPX Option chain were downloaded from https://www.optionsdx.com/product/spx-option-chain/
+Time frame chosen is from 2015-2023
+Files were in txt format. Some years had monthly files, while the more recent ones had quarterly files
+Since there were close to 100 files, the files were read in a local IDE and converted into a Pickle file
+The Pickle file is uploaded and can be used to generate a dataframe
+The entire data has 33 fields and around 1.78 lakh rows
+While there were no NA values, data types for some columns were not correct. They have been corrected
+These are the fields in the data:
+QUOTE_UNIXTIME                  int64
+QUOTE_READTIME                 object
+QUOTE_DATE             datetime64[ns]
+QUOTE_TIME_HOURS              float64
+UNDERLYING_LAST               float64
+EXPIRE_DATE            datetime64[ns]
+EXPIRE_UNIX                     int64
+DTE                           float64
+C_DELTA                       float64
+C_GAMMA                       float64
+C_VEGA                        float64
+C_THETA                       float64
+C_RHO                         float64
+C_IV                          float64
+C_VOLUME                      float64
+C_LAST                        float64
+C_SIZE                        float64
+C_BID                         float64
+C_ASK                         float64
+STRIKE                        float64
+P_BID                         float64
+P_ASK                         float64
+P_SIZE                        float64
+P_LAST                        float64
+P_DELTA                       float64
+P_GAMMA                       float64
+P_VEGA                        float64
+P_THETA                       float64
+P_RHO                         float64
+P_IV                          float64
+P_VOLUME                      float64
+STRIKE_DISTANCE               float64
+STRIKE_DISTANCE_PCT           float64
+
+C stands for Call Options, while P stands for Put options. 
+
